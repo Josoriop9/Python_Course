@@ -28,7 +28,8 @@ for transaction in transactions:
 # 4. The average, rounded to 1 decimal. Store it in average.
 #    Hint: you already have the total.
 
-average = total / 6
+power = len(transactions)
+average = round(total / power, 1)
 
 # 5. FILTER: a new list with only the even numbers, in the same order.
 #    Store it in evens.
