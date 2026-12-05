@@ -225,22 +225,47 @@ print("1. total:", total == 450)
 #print("3. per_customer:", per_customer == {"Ana": 170, "Luis": 80, "Marta": 200})
 '''
 
+'''
 # 1. ONE LINE: unpack the tuple into year, month and day.
 date = (2026, 12, 5)
-x, y, z = date
-print(x, y, z)
+year, month, day = date
+#print(year, month, day)
 
 # 2. ONE LINE: swap the values of first and last.
 first = "Ana"
 last = "Luis"
+first, last = last, first
 
 
 # 3. The total of all the amounts, unpacking each tuple in the for.
 #    Store it in total.
 payments = [("Ana", 120), ("Luis", 80), ("Marta", 200)]
+total = 0 
+for name, amount in payments: 
+    total = amount + total
+print(total)
+# --- Tests ---
+print("1. date:", year == 2026 and month == 12 and day == 5)
+print("2. swap:", first == "Luis" and last == "Ana")
+print("3. total:", total == 400)
+'''
 
+emails = ["ana@mail.com", "luis@mail.com", "ana@mail.com", "marta@mail.com", "luis@mail.com"]
+
+# 1. ONE LINE: how many DIFFERENT emails there are. Store it in unique_count.
+unique_count = len(set(emails))
+
+
+monday = {"ana", "luis", "marta"}
+tuesday = {"luis", "pedro", "marta"}
+
+# 2. ONE LINE: who came BOTH days. Store it in both_days.
+both_days = monday & tuesday
+
+# 3. ONE LINE: who came on Monday but NOT on Tuesday. Store it in only_monday.
+only_monday = monday - tuesday
 
 # --- Tests ---
-#print("1. date:", year == 2026 and month == 12 and day == 5)
-#print("2. swap:", first == "Luis" and last == "Ana")
-#print("3. total:", total == 400)
+print("1. unique_count:", unique_count == 3)
+print("2. both_days:", both_days == {"luis", "marta"})
+print("3. only_monday:", only_monday == {"ana"})
