@@ -250,6 +250,7 @@ print("2. swap:", first == "Luis" and last == "Ana")
 print("3. total:", total == 400)
 '''
 
+'''
 emails = ["ana@mail.com", "luis@mail.com", "ana@mail.com", "marta@mail.com", "luis@mail.com"]
 
 # 1. ONE LINE: how many DIFFERENT emails there are. Store it in unique_count.
@@ -269,3 +270,4 @@ only_monday = monday - tuesday
 print("1. unique_count:", unique_count == 3)
 print("2. both_days:", both_days == {"luis", "marta"})
 print("3. only_monday:", only_monday == {"ana"})
+'''
