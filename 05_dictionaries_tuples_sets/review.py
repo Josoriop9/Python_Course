@@ -188,6 +188,7 @@ print(counts)
 #print("counts:", counts == {"coffee": 3, "tea": 2, "juice": 2})
 '''
 
+'''
 orders = [
     {"customer": "Ana", "amount": 120},
     {"customer": "Luis", "amount": 80},
@@ -222,3 +223,24 @@ print(per_customer)
 print("1. total:", total == 450)
 #print("2. big_customers:", big_customers == ["Ana", "Marta"])
 #print("3. per_customer:", per_customer == {"Ana": 170, "Luis": 80, "Marta": 200})
+'''
+
+# 1. ONE LINE: unpack the tuple into year, month and day.
+date = (2026, 12, 5)
+x, y, z = date
+print(x, y, z)
+
+# 2. ONE LINE: swap the values of first and last.
+first = "Ana"
+last = "Luis"
+
+
+# 3. The total of all the amounts, unpacking each tuple in the for.
+#    Store it in total.
+payments = [("Ana", 120), ("Luis", 80), ("Marta", 200)]
+
+
+# --- Tests ---
+#print("1. date:", year == 2026 and month == 12 and day == 5)
+#print("2. swap:", first == "Luis" and last == "Ana")
+#print("3. total:", total == 400)
