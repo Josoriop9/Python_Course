@@ -111,7 +111,7 @@ for fruits, stocked in stock.items():
 print("1. most_stocked:", most_stocked == "grapes")
 print("2. least_stocked:", least_stocked == "mangos")
 '''
-
+'''
 colors = ["red", "blue", "red", "green", "blue", "red"]
 
 # Count how many times each color appears. Store the dictionary in counts.
@@ -139,3 +139,86 @@ for word in words:
 
 # --- Tests ---
 print("counts:", counts == {"to": 2, "be": 2, "or": 1, "not": 1})
+'''
+
+'''
+user = {"name": "Ana", "age": 30}
+
+# 1. ONE LINE: the user's city, or "unknown" if there's no city. Store it in city.
+city = user.get("city", "unknown")
+
+# 2. ONE LINE: the user's age, or 0 if there's no age. Store it in age.
+age = user.get("age", 0)
+
+# 3. Count the votes with get, WITHOUT if / else. Store the dictionary in votes.
+ballots = ["yes", "no", "yes", "yes", "abstain", "no"]
+votes = {}
+for ballot in ballots:
+    votes[ballot] = votes.get(ballot, 0) + 1
+print(votes)
+# --- Tests ---
+print("1. city:", city == "unknown")
+print("2. age:", age == 30)
+print("3. votes:", votes == {"yes": 3, "no": 2, "abstain": 1})
+'''
+
+'''
+orders = ["pizza", "burger", "pizza", "salad", "pizza", "burger"]
+
+# Count how many times each dish was ordered, using get.
+# Store the dictionary in counts.
+counts = {}
+for order in orders:
+    counts[order] = counts.get(order, 0) + 1
+print(counts)
+# --- Tests ---
+print("counts:", counts == {"pizza": 3, "burger": 2, "salad": 1})
+'''
+
+'''
+drinks = ["coffee", "tea", "coffee", "juice", "coffee", "tea", "juice"]
+# Count how many times each drink was ordered.
+# Use the three steps: a = get, b = a + 1, store b.
+# Store the dictionary in counts.
+counts = {}
+for drink in drinks: 
+    counts[drink] = counts.get(drink, 0) + 1
+print(counts)
+# --- Tests ---
+#print("counts:", counts == {"coffee": 3, "tea": 2, "juice": 2})
+'''
+
+orders = [
+    {"customer": "Ana", "amount": 120},
+    {"customer": "Luis", "amount": 80},
+    {"customer": "Ana", "amount": 50},
+    {"customer": "Marta", "amount": 200},
+]
+
+# 1. ACCUMULATOR: the total of all the amounts. Store it in total.
+total = 0
+for order in orders:
+    total = total + order["amount"]
+
+# 2. FILTER: a list with the NAMES of the customers whose order is OVER 100.
+#    Store it in big_customers.
+big_customers = []
+for order in orders: 
+    if order["amount"] > 100:
+        big_customers.append(order["customer"])
+
+# 3. TOTAL PER CUSTOMER: a dictionary with how much each customer spent.
+#    Store it in per_customer.
+#    Same pattern as the drinks, but instead of + 1, add the amount.
+per_customer = {}
+for order in orders:
+    a = per_customer.get(order["customer"], 0)
+    b = a + order["amount"]
+    per_customer[order["customer"]] = b
+print(per_customer)
+
+
+# --- Tests ---
+print("1. total:", total == 450)
+#print("2. big_customers:", big_customers == ["Ana", "Marta"])
+#print("3. per_customer:", per_customer == {"Ana": 170, "Luis": 80, "Marta": 200})
