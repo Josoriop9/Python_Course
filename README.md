@@ -1,81 +1,59 @@
-# Python Course, following CS50P
+# Python Course
 
-A full roadmap based on **CS50P** (Harvard, *Introduction to Programming with Python*), from zero to final project.
+My Python course, organized by topic and based on CS50P (Harvard, *Introduction to Programming with Python*).
 
-Official site: https://cs50.harvard.edu/python
+Official CS50P site: https://cs50.harvard.edu/python
 
----
+## How it's organized
 
-## Where I am
+Each topic has its own folder with:
+- `lesson.py`: the theory, to read and run.
+- `exercises.py`: my exercises, topic by topic, with tests that print `True` or `False`.
+- `practice_*.py`, `capstone_*.py`, `review.py`: extra practice.
 
-| CS50P | Topic | My classes | Status |
-|---|---|---|---|
-| Week 0 | Functions, Variables | Class 1 (variables) and Class 6 (functions) | Variables ✅ · Functions ▶️ **I'm here** |
-| Week 1 | Conditionals | Class 2 | ✅ |
-| Week 2 | Loops (includes lists and dictionaries) | Classes 3, 4 and 5 | ✅ · Dictionaries need reinforcement |
-| Week 3 | Exceptions | — | ⏳ |
-| Week 4 | Libraries | — | ⏳ |
-| Week 5 | Unit Tests | — | ⏳ |
-| Week 6 | File I/O | — | ⏳ |
-| Week 7 | Regular Expressions | — | ⏳ |
-| Week 8 | Object-Oriented Programming | — | ⏳ |
-| Week 9 | Et Cetera | — | ⏳ |
-| Final | Final Project | — | ⏳ |
+Reviews that mix several lessons live in `reviews/`.
 
----
+## Topics
 
-## Full syllabus
+| # | Topic | Status |
+|---|---|---|
+| 01 | Python basics | ✅ |
+| 02 | Conditionals | ✅ |
+| 03 | Lists and loops | ✅ |
+| 04 | Strings | ✅ |
+| 05 | Dictionaries, tuples and sets | ✅ |
+| 06 | Functions | ✅ |
+| 07 | Errors and exceptions | ⏳ |
+| 08 | List comprehensions | ⏳ |
+| 09 | Modules and libraries | ⏳ |
+| 10 | Files | ⏳ |
+| 11 | Testing | ⏳ |
+| 12 | Regular expressions | ⏳ |
+| 13 | Classes and OOP | ⏳ |
+| 14 | Final project | ⏳ |
 
-### Week 0 · Functions, Variables ▶️
-- `def`, parameters, `return` vs `print`, default values, variable scope.
-- Variables, `int`, `float`, `str`, f-strings, `input()`. ✅
-- **Problem Set 0:** Indoor Voice, Playback Speed, Making Faces, Einstein, Tip Calculator.
+Plus `leetcode/` for daily easy problems.
 
-### Week 1 · Conditionals ✅
-- `if / elif / else`, `and`, `or`, `not`, comparisons, `match`.
-- **Problem Set 1:** Deep Thought, Home Federal Savings Bank, File Extensions, Math Interpreter, Meal Time.
+## My method
+1. **Four questions before writing code:** What do I have? What do I want? How would I do it by hand? Which pattern is it?
+2. **One topic at a time:** explanation, one exercise, fix it, then the next topic.
+3. **Hints before answers.** Full solution only after 10+ minutes stuck.
+4. **Test edge cases**, not just the example that works.
+5. **Handwrite in my notebook** only what I struggle to remember.
 
-### Week 2 · Loops ✅
-- `for`, `while`, `range`, lists, strings, dictionaries.
-- Patterns: counter, accumulator, champion, frequency count.
-- **Problem Set 2:** camelCase, Coke Machine, Just setting up my twttr, Vanity Plates, Nutrition Facts.
+## Log
 
-### Week 3 · Exceptions
-- `try / except / else`, `ValueError`, `KeyError`, re-prompting until input is valid.
-- **Problem Set 3:** Fuel Gauge, Felipe's Taqueria, Grocery List, Outdated.
+**What I've mastered:** variables, f-strings, `//` and `%`, `if/elif/else`, lists, `for`, `while`, strings and their methods, dictionaries, `get`, tuples, sets, functions with `return`, and five patterns: counter, accumulator, champion, filter and count by key.
 
-### Week 4 · Libraries
-- `import`, `random`, `statistics`, `sys.argv`, installing packages with `pip`, calling APIs, JSON.
-- **Problem Set 4:** Emojize, Frank Ian and Glen's Letters, Adieu Adieu, Guessing Game, Little Professor, Bitcoin Price Index.
+**Mistakes I keep making:**
+- Incomplete questions: write `x % 2 == 0`, and repeat the variable on each side of `or`.
+- One variable, one purpose. In dictionaries: the list you loop vs the dictionary you fill.
+- `>` vs `>=`: "over" means `>`.
+- Hardcoding: write rules, not answers.
+- Calculating inside the loop what belongs after it.
 
-### Week 5 · Unit Tests
-- `assert`, `pytest`, testing normal cases, edge cases and errors.
-- **Problem Set 5:** Testing my twttr, Back to the Bank, Re-requesting a Vanity Plate, Refueling.
-
-### Week 6 · File I/O
-- `open`, `with`, reading and writing text, CSV.
-- **Problem Set 6:** Lines of Code, Pizza Py, Scourgify, CS50 P-Shirt.
-
-### Week 7 · Regular Expressions
-- `re.search`, patterns, validating emails and formats.
-- **Problem Set 7:** NUMB3RS, Watch on YouTube, Working 9 to 5, Regular, um, Expressions?, Response Validation.
-
-### Week 8 · Object-Oriented Programming
-- Classes, objects, methods, `__init__`, properties.
-- **Problem Set 8:** Seasons of Love, Cookie Jar, CS50 Shirtificate.
-
-### Week 9 · Et Cetera
-- `set`, type hints, docstrings, list comprehensions, `map`, `filter`, generators.
-
-### Final Project
-- A project of my own that uses everything from the course.
-
----
-
-## Extra practice
-From Week 2 on, one easy LeetCode problem per day:
-- Strings: palindrome ✅, reverse words, anagrams.
-- Lists: max, min, sum, duplicates.
-- Dictionaries: frequency count, first unique character, two sum.
-
--
+**Phrases to remember:**
+- `=` means "store here".
+- The `for` goes through what you count; the `if` asks your dictionary.
+- Brackets open a drawer and store in it; `.get()` only reads.
+- `print` shows; `return` hands back.
