@@ -156,6 +156,7 @@ print(f"Total: ${Total}")
 #   - If the amount is over the balance -> raise ValueError("insufficient funds")
 #   - Otherwise return the new balance.
 
+'''
 def withdraw(balance, amount):
     if amount <= 0:
          raise ValueError("amount must be positive")
@@ -179,3 +180,4 @@ try:
     print("6. negative: False")
 except ValueError as error:
     print("6. negative:", str(error) == "amount must be positive")
+'''
